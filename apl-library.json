@@ -1,0 +1,20 @@
+{
+  "name": "abx_dl",
+  "package": "abx-dl",
+  "version": "1.0.0",
+  "title": "مكتبة abx_dl — مكتبة abx_dl للغة APL للغة APL",
+  "description": "مكتبة abx_dl للغة APL. كلمات عربية للغة APL تلف حزمة abx_dl.",
+  "entry": "abx_dl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "abx-dl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "abx_dl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-abx_dl"
+}
